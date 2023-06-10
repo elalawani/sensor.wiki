@@ -1,5 +1,4 @@
-# here are all colors, fonts and icons that will be used on this project
-
+# colors, fonts and icons
 
 
 ***
