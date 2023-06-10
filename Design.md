@@ -3,7 +3,7 @@
 
 
 ***
-colors:
+## colors:
 
 ## Darkmode:
 * buttons: primary = sky-800 && secondary slate-600
